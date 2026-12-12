@@ -1010,11 +1010,6 @@ if (venueName == "★crawfordsSocial") {
 	if (checkVenueClosure(venueInfo.title, fulldateVar) && loadVenueCards == 0)
 		venueClosedText = '<span style="color: red; font-weight: 600;">Cancelled This Week</span><br>';
 
-if (venueName == "breakers") {
-   tags = '<span class="card-tag">All Ages</span>&nbsp<br><span class="card-tag">Under 18 With A Parent</span><br><span class="card-tag">Led By <a href="https://www.instagram.com/dancingwithdev5678/" target="_blank">DJ Josh & DI Dev</a></span>';
-   venueInfo = { title: "Breakers Sports Bar", time: "6:30 PM - 12:00 AM", location: "398 N Moorpark Rd, Thousand Oaks, CA 91360", URL: "https://www.instagram.com/p/DfqjUXrMBpF/" };
-}
-
 if (venueName == "★sunlandVintageWinery") {
    tags = '<span class="card-tag">Beginner Lesson @ 6 PM</span><br><span class="card-tag">Social Dancing After 7 PM</span><span class="card-tag">Led by <a href="https://www.facebook.com/profile.php?id=61591496595702">Tori Hussey</a></span>';
    venueInfo = { title: "Sunland Vintage Winery", time: "6:00 PM - 9:00 PM", location: "1321 E Thousand Oaks Blvd #108-A, Thousand Oaks, CA 91362", URL: "https://www.facebook.com/profile.php?id=61591496595702" };
@@ -2707,11 +2702,6 @@ if (everySixWeeks("November 6, 2026") && dayOfWeek == "Friday")
 if (createCustomEvent("Nov 10, 2026")) {
 	document.getElementById(calendarDay).innerHTML = document.getElementById(calendarDay).innerHTML + "<br><span class='orangeUnderline dayFontSize' onclick='viewVenue(\"★elRoblar\", " + calendarDay + ");'><span class='orangeLi'>&#9733</span> Hotel El Roblar</span>"
 }
-
-						  //breakers
-if (dayOfWeek == "Friday")
-    document.getElementById(calendarDay).innerHTML = document.getElementById(calendarDay).innerHTML + "<br><span class='lightredUnderline dayFontSize' onclick='viewVenue(\"breakers\", " + calendarDay + ");'><span class='lightredLi' style='font-size: 16px; line-height: 1.2;'>&#9733;</span> Breakers</span>"
-
 
 						  //sunlandVintageWinery
 if (createCustomEvent("Dec 1, 2026"))
