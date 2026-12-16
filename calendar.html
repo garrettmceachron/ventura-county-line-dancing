@@ -996,6 +996,11 @@ if (venueName == "★crawfordsSocial") {
    venueInfo = { title: "Crawford's Social", time: "8:00 PM - 12:00 AM", location: "974 S Westlake Blvd, Westlake Village, CA 91361", URL: "https://www.instagram.com/xenyeehaw/" };
 }
 
+if (venueName == "★venturaHarborParadeOfLights") {
+   tags = '<span class="card-tag">All Ages</span><br><span class="card-tag">Led By <a href="https://www.facebook.com/groups/322114374470048/posts/30515474171374004/" target="_blank">Ventucky Stompers, Candy Sherwin</a></span>';
+   venueInfo = { title: "Ventura Harbor Parade of Lights", time: "4:00pm - 6:00pm", location: "34.24291338267296, -119.26120745511015", URL: "https://www.instagram.com/p/Dg8ZWWUiz59/" };
+}
+
 
 	function checkVenueClosure(name, date) {
 		for (var i = 0; i < venuesClosed.length; i++) {
@@ -1382,8 +1387,12 @@ var currentFilters = "";
 var filterTags = "";
 var checkForOptionalTags = [];
 
-const venuesClosed = ['Sunland Vintage Winery', 'December 1, 2026',
-					  'Lucky Strike Moorpark', 'December 1, 2026'
+const venuesClosed = ['The Barn', 'December 21, 2026',
+					  'The Barn', 'December 28, 2026',
+					  'Dave & Busters', 'December 17, 2026',
+					  'Dave & Busters', 'December 24, 2026',
+					  'Dave & Busters', 'December 31, 2026',
+					  'Red Engine Brewing Co.', 'December 25, 2026'
 				   ];
  
 function enableFilters() {
@@ -2695,7 +2704,7 @@ if (createCustomEvent("Oct 17, 2026"))
 	}
 
 						//crawfordsSocial
-if (everySixWeeks("November 6, 2026") && dayOfWeek == "Friday")
+if (everySixWeeks("November 6, 2026") && dayOfWeek == "Friday" && createCustomEvent("Dec 18, 2026") == 0)
     document.getElementById(calendarDay).innerHTML = document.getElementById(calendarDay).innerHTML + "<br><span class='lightredUnderline dayFontSize' onclick='viewVenue(\"★crawfordsSocial\", " + calendarDay + ");'><span class='lightredLi'>&#9733;</span> Crawford's Social</span>"
 
 						//Hotel El Roblar	
@@ -2706,6 +2715,10 @@ if (createCustomEvent("Nov 10, 2026")) {
 						  //sunlandVintageWinery
 if (createCustomEvent("Dec 1, 2026"))
     document.getElementById(calendarDay).innerHTML = document.getElementById(calendarDay).innerHTML + "<br><span class='lightredUnderline dayFontSize' onclick='viewVenue(\"★sunlandVintageWinery\", " + calendarDay + ");'><span class='lightredLi' style='font-size: 16px; line-height: 1.2;'>&#9733;</span> Sunland Vintage Winery</span>"
+
+//venturaHarborParadeOfLights
+if (createCustomEvent("Dec 19, 2026"))
+    document.getElementById(calendarDay).innerHTML = document.getElementById(calendarDay).innerHTML + "<br><span class='lightredUnderline dayFontSize' onclick='viewVenue(\"★venturaHarborParadeOfLights\", " + calendarDay + ");'><span class='lightredLi' style='font-size: 16px; line-height: 1.2;'>&#9733;</span> Ventura Harbor Parade of Lights</span>"
 
 if (scheduleView == 1) {
 
